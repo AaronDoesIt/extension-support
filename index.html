@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WAArtsAndCraft Extensions — Support</title>
+<style>
+  :root {
+    --paper: #f8f7f4; --card: #ffffff; --ink: #21272b; --muted: #5d6a70;
+    --line: #ddd9d1; --accent: #0e6473; --plum: #5f0f40;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #14181b; --card: #1b2126; --ink: #e8e6e1; --muted: #9aa7ac;
+      --line: #2b333a; --accent: #4fb3c4; --plum: #c77da8;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--paper); color: var(--ink); font: 16px/1.65 "Segoe UI", system-ui, sans-serif; padding: 48px 20px 80px; }
+  .sheet { max-width: 720px; margin: 0 auto; }
+  .kicker { font: 600 12px/1 Consolas, monospace; letter-spacing: 0.14em; text-transform: uppercase; color: var(--plum); }
+  h1 { font: 700 34px/1.15 Georgia, serif; margin: 10px 0 6px; }
+  .dek { color: var(--muted); max-width: 58ch; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 8px; }
+  nav a { font-size: 13.5px; color: var(--accent); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; background: var(--card); }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px 24px; margin-top: 20px; scroll-margin-top: 16px; }
+  h2 { font: 700 22px/1.2 Georgia, serif; }
+  .tag { color: var(--muted); font-size: 14px; margin: 2px 0 10px; }
+  h3 { font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin: 14px 0 4px; }
+  p { margin: 6px 0; max-width: 62ch; }
+  a { color: var(--accent); }
+  footer { margin-top: 32px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="kicker">WAArtsAndCraft</div>
+  <h1>Extension Support</h1>
+  <p class="dek">Small, honest browser tools. Every one of them runs entirely on your device and collects nothing. Questions or trouble: <a href="mailto:aaronaudio@gmail.com">aaronaudio@gmail.com</a> — include the extension name and what you expected to happen.</p>
+
+  <nav>
+    <a href="#fee-peek">Fee Peek</a><a href="#tag-draft">Tag Draft</a><a href="#thumb-peek">Thumb Peek</a><a href="#tab-shelf">Tab Shelf</a><a href="#focus-fence">Focus Fence</a><a href="#daybreak-tab">Daybreak Tab</a><a href="#hue-grab">Hue Grab</a><a href="#json-neat">JSON Neat</a>
+  </nav>
+
+  <section id="fee-peek">
+    <h2>Fee Peek</h2>
+    <p class="tag">Profit calculator for Etsy sellers</p>
+    <p>Type a price and your costs; get the full Etsy fee breakdown (listing, transaction, processing, Offsite Ads), net profit, margin, and the price to charge for a target margin. Your numbers are remembered between opens.</p>
+    <h3>Common questions</h3>
+    <p><b>The fees look different from mine.</b> Every rate is editable in Settings (the "Rates" link) — defaults are US rates; adjust to your country and they stick.</p>
+    <p><b>Does it read my shop?</b> No. It only calculates from numbers you type. No page access, no network requests.</p>
+    <h3>Privacy</h3>
+    <p>Collects nothing. The only permission is <i>storage</i>, used to save your own inputs on your device / Chrome profile.</p>
+  </section>
+
+  <section id="tag-draft">
+    <h2>Tag Draft</h2>
+    <p class="tag">13-tag builder for Etsy sellers</p>
+    <p>Compose your 13 tags with live character counts, over-length and duplicate flags, a 140-character title meter, and named tag sets you can save per niche and reload. One click copies the whole set.</p>
+    <h3>Common questions</h3>
+    <p><b>Copy button didn't work?</b> Click inside the popup first, then Copy — browsers require a user action before allowing clipboard writes.</p>
+    <h3>Privacy</h3>
+    <p>Collects nothing. <i>storage</i> only, for your drafts and saved sets.</p>
+  </section>
+
+  <section id="thumb-peek">
+    <h2>Thumb Peek</h2>
+    <p class="tag">Thumbnail preview for YouTube creators</p>
+    <p>Click the toolbar icon, drop in a thumbnail, and see it at real size in home, search, and sidebar layouts, light and dark, with live title truncation.</p>
+    <h3>Common questions</h3>
+    <p><b>Where does my image go?</b> Nowhere. It's read locally in the tab and never uploaded — the extension requests no permissions at all.</p>
+    <h3>Privacy</h3>
+    <p>Collects nothing. Zero permissions.</p>
+  </section>
+
+  <section id="tab-shelf">
+    <h2>Tab Shelf</h2>
+    <p class="tag">Save every tab for later</p>
+    <p>One click sweeps all normal tabs in the window onto a dated shelf and closes them (pinned tabs stay). Open the shelf to restore one tab or all of them.</p>
+    <h3>Common questions</h3>
+    <p><b>Where are my shelves stored?</b> On your device only. Deleting the extension deletes them, so restore anything you need first.</p>
+    <h3>Privacy</h3>
+    <p>Collects nothing. <i>tabs</i> is used only when you click Shelf, to read titles/addresses of the tabs being saved; <i>storage</i> holds your shelves locally.</p>
+  </section>
+
+  <section id="focus-fence">
+    <h2>Focus Fence</h2>
+    <p class="tag">Site blocker with a timer</p>
+    <p>List your distraction sites, pick a length, press Start. Those sites won't load until the timer ends; the badge counts down; End Early exists because this is a fence, not a prison.</p>
+    <h3>Common questions</h3>
+    <p><b>A blocked page shows a browser error.</b> That's the fence working — blocked requests are refused outright rather than redirected.</p>
+    <p><b>A page I already had open still shows.</b> Already-loaded pages stay; any reload or new visit hits the fence.</p>
+    <h3>Privacy</h3>
+    <p>Collects nothing and reads no browsing. Block rules apply only to the sites you typed, only during a session you started.</p>
+  </section>
+
+  <section id="daybreak-tab">
+    <h2>Daybreak Tab</h2>
+    <p class="tag">A calm new tab</p>
+    <p>Clock, date, a greeting, one daily focus (it resets each morning), three to-dos, and a quiet gradient sky that changes daily. The skies are built in — the page makes no network requests.</p>
+    <h3>Common questions</h3>
+    <p><b>Chrome asked "keep this new tab page?"</b> That's Chrome's standard prompt whenever any extension changes the new tab — choose Keep.</p>
+    <h3>Privacy</h3>
+    <p>Collects nothing. <i>storage</i> only, for your name, focus, and to-dos.</p>
+  </section>
+
+  <section id="hue-grab">
+    <h2>Hue Grab</h2>
+    <p class="tag">Eyedropper color picker</p>
+    <p>Pick any color on screen with Chrome's built-in eyedropper; the hex is copied instantly, with RGB and HSL one click away and an 18-color history.</p>
+    <h3>Common questions</h3>
+    <p><b>"Needs Chrome 95+"?</b> Your browser predates the EyeDropper API — update Chrome and it appears.</p>
+    <h3>Privacy</h3>
+    <p>Collects nothing. The eyedropper is the browser's own; <i>storage</i> keeps your color history.</p>
+  </section>
+
+  <section id="json-neat">
+    <h2>JSON Neat</h2>
+    <p class="tag">Paste, pretty, copy</p>
+    <p>Paste JSON into the left pane; the right pane shows a collapsible, color-coded tree live, or the exact error with line, column, and a caret. Copy back pretty or minified.</p>
+    <h3>Common questions</h3>
+    <p><b>Is my JSON sent anywhere?</b> No. The extension requests no permissions and makes no network requests; everything happens inside the tab.</p>
+    <h3>Privacy</h3>
+    <p>Collects nothing. Zero permissions.</p>
+  </section>
+
+  <footer>
+    <p>Made by WAArtsAndCraft — also on <a href="https://www.etsy.com/shop/WAArtsAndCraft" rel="noreferrer">Etsy</a>. These tools are independent and not affiliated with Etsy, Inc., YouTube, or Google.</p>
+  </footer>
+</div>
+</body>
+</html>
